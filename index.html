@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Rishit Thaper, Full-Stack Software Engineer with experience in full-stack development, geospatial software, and applied AI.">
+    <title>Rishit Thaper | Full-Stack Software Engineer</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <article class="profile-card" aria-labelledby="profile-name">
+        <header class="profile-header">
+          <div class="profile-art" aria-hidden="true">
+            <div class="orbit orbit-outer"></div>
+            <div class="orbit orbit-middle"></div>
+            <div class="orbit orbit-inner"></div>
+            <div class="orbit-center"></div>
+          </div>
+
+          <div class="profile-toolbar">
+            <span class="monogram" aria-hidden="true">RT</span>
+            <button class="theme-toggle" type="button" aria-pressed="false" hidden>
+              <span class="moon-icon" aria-hidden="true"></span>
+              Dark mode
+            </button>
+          </div>
+
+          <div class="profile-intro">
+            <h1 id="profile-name">Rishit Thaper</h1>
+            <p class="profile-role">Full-Stack Software Engineer</p>
+            <p class="profile-summary">
+              I build and operate production software, from web platforms and geospatial tools to AI assistants.
+            </p>
+          </div>
+        </header>
+
+        <section class="expertise" aria-labelledby="expertise-heading">
+          <h2 id="expertise-heading">Expertise</h2>
+          <div class="domain-tabs" role="tablist" aria-labelledby="expertise-heading" hidden>
+            <button id="tab-full-stack" type="button" role="tab" aria-selected="true" aria-controls="panel-full-stack">Full-stack</button>
+            <button id="tab-geospatial" type="button" role="tab" aria-selected="false" aria-controls="panel-geospatial" tabindex="-1">Geospatial</button>
+            <button id="tab-applied-ai" type="button" role="tab" aria-selected="false" aria-controls="panel-applied-ai" tabindex="-1">Applied AI</button>
+          </div>
+
+          <div class="domain-content">
+            <section class="domain-panel" id="panel-full-stack">
+              <h3 class="domain-heading">Full-stack</h3>
+              <p>Web applications, APIs, and background jobs backed by PostgreSQL.</p>
+              <ul class="skills" role="list" aria-label="Full-stack skills">
+                <li>TypeScript</li>
+                <li>React</li>
+                <li>Next.js</li>
+                <li>NestJS</li>
+                <li>PostgreSQL</li>
+                <li>Redis</li>
+                <li>Google Cloud</li>
+              </ul>
+            </section>
+
+            <section class="domain-panel" id="panel-geospatial">
+              <h3 class="domain-heading">Geospatial</h3>
+              <p>Interactive maps, spatial analysis, and drone data integrations.</p>
+              <ul class="skills" role="list" aria-label="Geospatial skills">
+                <li>MapLibre GL JS</li>
+                <li>PostGIS</li>
+                <li>Spatial queries</li>
+                <li>BullMQ</li>
+                <li>DroneDeploy</li>
+              </ul>
+            </section>
+
+            <section class="domain-panel" id="panel-applied-ai">
+              <h3 class="domain-heading">Applied AI</h3>
+              <p>AI assistants that retrieve relevant information to help users complete repetitive tasks.</p>
+              <ul class="skills" role="list" aria-label="Applied AI skills">
+                <li><abbr title="Retrieval-augmented generation">RAG</abbr></li>
+                <li>Embeddings</li>
+                <li>pgvector</li>
+                <li>Vector search</li>
+                <li>OpenAI API</li>
+                <li>Gemini API</li>
+              </ul>
+            </section>
+          </div>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
